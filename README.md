@@ -4,7 +4,7 @@ My journey has taken me from developing ML solutions for fuel cell research to l
 
 Check out my SaaS projects: 
 - A Research platform for long-short equities trading. The [Long Short Terminal](https://LS-Terminal.com)
-- Learn how professionals build Long/Short Equities Portfolios at [TradeLongShort.com](https://TradeLongShort.com)
+- Learn how professionals build Long/Short Equities Portfolios at [Trade Long Short.com](https://TradeLongShort.com)
 
 
 📫 Reach me: jannik@wirtz.ai
